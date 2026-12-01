@@ -214,7 +214,7 @@
 		<Player>
 			<NAME>SUNIEV, AYDAR</NAME>
 			<CAPTAIN></CAPTAIN>
-			<UNPROTECTED></UNPROTECTED>
+			<UNPROTECTED>Y</UNPROTECTED>
 			<WEB>https://www.hockeydb.com/ihdb/stats/pdisplay.php?pid=251765</WEB>
 			<TEAM>VGK</TEAM>
 			<POS>FWD</POS>
@@ -1960,7 +1960,7 @@
 		<Player>
 			<NAME>ALLAN, NOLAN</NAME>
 			<CAPTAIN></CAPTAIN>
-			<UNPROTECTED></UNPROTECTED>
+			<UNPROTECTED>Y</UNPROTECTED>
 			<WEB>https://www.hockeydb.com/ihdb/stats/pdisplay.php?pid=217929</WEB>
 			<TEAM>VGK</TEAM>
 			<POS>DEF</POS>
@@ -8548,7 +8548,7 @@
 		<Player>
 			<NAME>STROME, RYAN</NAME>
 			<CAPTAIN></CAPTAIN>
-			<UNPROTECTED></UNPROTECTED>
+			<UNPROTECTED>Y</UNPROTECTED>
 			<WEB>https://www.hockeydb.com/ihdb/stats/pdisplay.php?pid=122942</WEB>
 			<TEAM>VGK</TEAM>
 			<POS>FWD</POS>
