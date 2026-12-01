@@ -2248,7 +2248,7 @@
 		<Player>
 			<NAME>SOLBERG, STIAN</NAME>
 			<CAPTAIN></CAPTAIN>
-			<UNPROTECTED>Y</UNPROTECTED>
+			<UNPROTECTED></UNPROTECTED>
 			<WEB>https://www.hockeydb.com/ihdb/stats/pdisplay.php?pid=272901</WEB>
 			<TEAM>EDM</TEAM>
 			<POS>DEF</POS>
@@ -9133,7 +9133,7 @@
 		<Player>
 			<NAME>GOSTISBEHERE, SHAYNE</NAME>
 			<CAPTAIN>A</CAPTAIN>
-			<UNPROTECTED></UNPROTECTED>
+			<UNPROTECTED>Y</UNPROTECTED>
 			<WEB>https://www.hockeydb.com/ihdb/stats/pdisplay.php?pid=146214</WEB>
 			<TEAM>EDM</TEAM>
 			<POS>DEF</POS>
@@ -11266,7 +11266,7 @@
 		<Player>
 			<NAME>MONTOUR, BRANDON</NAME>
 			<CAPTAIN></CAPTAIN>
-			<UNPROTECTED></UNPROTECTED>
+			<UNPROTECTED>Y</UNPROTECTED>
 			<WEB>https://www.hockeydb.com/ihdb/stats/pdisplay.php?pid=170326</WEB>
 			<TEAM>EDM</TEAM>
 			<POS>DEF</POS>
