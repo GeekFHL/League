@@ -2,16 +2,16 @@
 
 <GFHL>
 	<UPDATED>November 30, 2026</UPDATED>
-	<LASTTRANS>VAN-PIT Trade (Wright for Greig)</LASTTRANS>
+	<LASTTRANS>Boston signs Kaskimaki (F), releases Castagna (F)</LASTTRANS>
 	<DB>
 		<Player>
 			<NAME>CASTAGNA, JONATHAN</NAME>
 			<CAPTAIN></CAPTAIN>
 			<UNPROTECTED></UNPROTECTED>
 			<WEB>https://www.hockeydb.com/ihdb/stats/pdisplay.php?pid=249134</WEB>
-			<TEAM>BOS</TEAM>
+			<TEAM>fa</TEAM>
 			<POS>FWD</POS>
-			<SLOT>22</SLOT>
+			<SLOT></SLOT>
 		</Player>
 		<Player>
 			<NAME>OSBURN, LUKE</NAME>
@@ -99,9 +99,9 @@
 			<CAPTAIN></CAPTAIN>
 			<UNPROTECTED></UNPROTECTED>
 			<WEB>https://www.hockeydb.com/ihdb/stats/pdisplay.php?pid=251090</WEB>
-			<TEAM>fa</TEAM>
+			<TEAM>BOS</TEAM>
 			<POS>FWD</POS>
-			<SLOT></SLOT>
+			<SLOT>8</SLOT>
 		</Player>
 		<Player>
 			<NAME>CAULFIELD, JUDD</NAME>
@@ -8768,7 +8768,7 @@
 			<WEB>https://www.hockeydb.com/ihdb/stats/pdisplay.php?pid=196744</WEB>
 			<TEAM>BOS</TEAM>
 			<POS>FWD</POS>
-			<SLOT>8</SLOT>
+			<SLOT>22</SLOT>
 		</Player>
 		<Player>
 			<NAME>TKACHUK, MATTHEW</NAME>
