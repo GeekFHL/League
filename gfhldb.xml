@@ -6208,7 +6208,7 @@
 		<Player>
 			<NAME>WOLF, DUSTIN</NAME>
 			<CAPTAIN></CAPTAIN>
-			<UNPROTECTED></UNPROTECTED>
+			<UNPROTECTED>Y</UNPROTECTED>
 			<WEB>https://www.hockeydb.com/ihdb/stats/pdisplay.php?pid=209887</WEB>
 			<TEAM>TB</TEAM>
 			<POS>GLT</POS>
@@ -10033,7 +10033,7 @@
 		<Player>
 			<NAME>STEEL, SAM</NAME>
 			<CAPTAIN></CAPTAIN>
-			<UNPROTECTED></UNPROTECTED>
+			<UNPROTECTED>Y</UNPROTECTED>
 			<WEB>https://www.hockeydb.com/ihdb/stats/pdisplay.php?pid=171350</WEB>
 			<TEAM>TB</TEAM>
 			<POS>FWD</POS>
@@ -12247,7 +12247,7 @@
 		<Player>
 			<NAME>VILARDI, GABRIEL</NAME>
 			<CAPTAIN></CAPTAIN>
-			<UNPROTECTED></UNPROTECTED>
+			<UNPROTECTED>Y</UNPROTECTED>
 			<WEB>https://www.hockeydb.com/ihdb/stats/pdisplay.php?pid=187453</WEB>
 			<TEAM>TB</TEAM>
 			<POS>FWD</POS>
