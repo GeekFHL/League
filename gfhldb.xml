@@ -2,7 +2,7 @@
 
 <GFHL>
 	<UPDATED>November 30, 2026</UPDATED>
-	<LASTTRANS>Boston signs Kaskimaki (F), releases Castagna (F)</LASTTRANS>
+	<LASTTRANS>Montreal signs Zach Whitecloud (D), releases Kyle Palmieri (F)</LASTTRANS>
 	<DB>
 		<Player>
 			<NAME>CASTAGNA, JONATHAN</NAME>
@@ -6831,9 +6831,9 @@
 			<CAPTAIN></CAPTAIN>
 			<UNPROTECTED></UNPROTECTED>
 			<WEB>https://www.hockeydb.com/ihdb/stats/pdisplay.php?pid=165828</WEB>
-			<TEAM>fa</TEAM>
+			<TEAM>MTL</TEAM>
 			<POS>DEF</POS>
-			<SLOT></SLOT>
+			<SLOT>17</SLOT>
 		</Player>
 		<Player>
 			<NAME>JOHANSSON, JONAS</NAME>
@@ -9189,9 +9189,9 @@
 			<CAPTAIN></CAPTAIN>
 			<UNPROTECTED></UNPROTECTED>
 			<WEB>https://www.hockeydb.com/ihdb/stats/pdisplay.php?pid=120908</WEB>
-			<TEAM>MTL</TEAM>
+			<TEAM>fa</TEAM>
 			<POS>FWD</POS>
-			<SLOT>6</SLOT>
+			<SLOT></SLOT>
 		</Player>
 		<Player>
 			<NAME>KAPRIZOV, KIRILL</NAME>
@@ -9668,7 +9668,7 @@
 			<WEB>https://www.hockeydb.com/ihdb/stats/pdisplay.php?pid=155408</WEB>
 			<TEAM>MTL</TEAM>
 			<POS>FWD</POS>
-			<SLOT>5</SLOT>
+			<SLOT>24</SLOT>
 		</Player>
 		<Player>
 			<NAME>WILSON, TOM</NAME>
@@ -10883,7 +10883,7 @@
 			<WEB>https://www.hockeydb.com/ihdb/stats/pdisplay.php?pid=122661</WEB>
 			<TEAM>MTL</TEAM>
 			<POS>FWD</POS>
-			<SLOT>24</SLOT>
+			<SLOT>6</SLOT>
 		</Player>
 		<Player>
 			<NAME>SPURGEON, JARED</NAME>
@@ -12413,7 +12413,7 @@
 			<WEB>https://www.hockeydb.com/ihdb/stats/pdisplay.php?pid=106939</WEB>
 			<TEAM>MTL</TEAM>
 			<POS>FWD</POS>
-			<SLOT>17</SLOT>
+			<SLOT>5</SLOT>
 		</Player>
 		<Player>
 			<NAME>VAN RIEMSDYK, JAMES</NAME>
