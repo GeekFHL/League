@@ -2,7 +2,7 @@
 
 <GFHL>
 	<UPDATED>December 7, 2026</UPDATED>
-	<LASTTRANS>Vancouver signs Bruno Idzan (F), releases Tyler Boucher (F)</LASTTRANS>
+	<LASTTRANS>Detroit signs Mathis Preston (F), releases Vitali Pinchuk (F)</LASTTRANS>
 	<DB>
 		<Player>
 			<NAME>MELANSON, JACOB</NAME>
@@ -12,6 +12,15 @@
 			<TEAM>MTL</TEAM>
 			<POS>FWD</POS>
 			<SLOT>17</SLOT>
+		</Player>
+		<Player>
+			<NAME>PRESTON, MATHIS</NAME>
+			<CAPTAIN></CAPTAIN>
+			<UNPROTECTED></UNPROTECTED>
+			<WEB>https://www.hockeydb.com/ihdb/stats/pdisplay.php?pid=270761</WEB>
+			<TEAM>DET</TEAM>
+			<POS>FWD</POS>
+			<SLOT>18</SLOT>
 		</Player>
 		<Player>
 			<NAME>IDZAN, BRUNO</NAME>
@@ -1071,9 +1080,9 @@
 			<CAPTAIN></CAPTAIN>
 			<UNPROTECTED></UNPROTECTED>
 			<WEB>https://www.hockeydb.com/ihdb/stats/pdisplay.php?pid=227259</WEB>
-			<TEAM>DET</TEAM>
+			<TEAM>fa</TEAM>
 			<POS>FWD</POS>
-			<SLOT>18</SLOT>
+			<SLOT></SLOT>
 		</Player>
 		<Player>
 			<NAME>JAMES, DOMINIC</NAME>
