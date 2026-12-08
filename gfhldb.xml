@@ -2,7 +2,7 @@
 
 <GFHL>
 	<UPDATED>December 7, 2026</UPDATED>
-	<LASTTRANS>Pittsburgh signs Vladimir Tarasenko (F), releases Elmer Soderblom (F)</LASTTRANS>
+	<LASTTRANS>Vancouver signs Bruno Idzan (F), releases Tyler Boucher (F)</LASTTRANS>
 	<DB>
 		<Player>
 			<NAME>MELANSON, JACOB</NAME>
@@ -12,6 +12,15 @@
 			<TEAM>MTL</TEAM>
 			<POS>FWD</POS>
 			<SLOT>17</SLOT>
+		</Player>
+		<Player>
+			<NAME>IDZAN, BRUNO</NAME>
+			<CAPTAIN></CAPTAIN>
+			<UNPROTECTED></UNPROTECTED>
+			<WEB>https://www.hockeydb.com/ihdb/stats/pdisplay.php?pid=263175</WEB>
+			<TEAM>VAN</TEAM>
+			<POS>FWD</POS>
+			<SLOT>8</SLOT>
 		</Player>
 		<Player>
 			<NAME>CASTAGNA, JONATHAN</NAME>
@@ -5328,9 +5337,9 @@
 			<CAPTAIN></CAPTAIN>
 			<UNPROTECTED></UNPROTECTED>
 			<WEB>https://www.hockeydb.com/ihdb/stats/pdisplay.php?pid=228207</WEB>
-			<TEAM>VAN</TEAM>
+			<TEAM>fa</TEAM>
 			<POS>FWD</POS>
-			<SLOT>8</SLOT>
+			<SLOT></SLOT>
 		</Player>
 		<Player>
 			<NAME>PINELLI, LUCA</NAME>
