@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="ISO-8859-1"?>
 
 <GFHL>
-	<UPDATED>December 3, 2026</UPDATED>
-	<LASTTRANS>Boston signs Dominic James (F), releases Filip Chytil (F)</LASTTRANS>
+	<UPDATED>December 7, 2026</UPDATED>
+	<LASTTRANS>Boston signs Rory Kerins (F), releases Alfons Freij (D)</LASTTRANS>
 	<DB>
 		<Player>
 			<NAME>MELANSON, JACOB</NAME>
@@ -792,9 +792,9 @@
 			<CAPTAIN></CAPTAIN>
 			<UNPROTECTED></UNPROTECTED>
 			<WEB>https://www.hockeydb.com/ihdb/stats/pdisplay.php?pid=251652</WEB>
-			<TEAM>BOS</TEAM>
+			<TEAM>fa</TEAM>
 			<POS>DEF</POS>
-			<SLOT>23</SLOT>
+			<SLOT></SLOT>
 		</Player>
 		<Player>
 			<NAME>HORCOFF, WILLIAM</NAME>
@@ -1836,9 +1836,9 @@
 			<CAPTAIN></CAPTAIN>
 			<UNPROTECTED></UNPROTECTED>
 			<WEB>https://www.hockeydb.com/ihdb/stats/pdisplay.php?pid=216268</WEB>
-			<TEAM>fa</TEAM>
+			<TEAM>BOS</TEAM>
 			<POS>FWD</POS>
-			<SLOT></SLOT>
+			<SLOT>3</SLOT>
 		</Player>
 		<Player>
 			<NAME>MEWS, HENRY</NAME>
@@ -6581,7 +6581,7 @@
 			<WEB>https://www.hockeydb.com/ihdb/stats/pdisplay.php?pid=233632</WEB>
 			<TEAM>BOS</TEAM>
 			<POS>FWD</POS>
-			<SLOT>3</SLOT>
+			<SLOT>23</SLOT>
 		</Player>
 		<Player>
 			<NAME>JARVIS, SETH</NAME>
