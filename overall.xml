@@ -153,7 +153,7 @@
 		<W>12</W>		
 		<L>15</L>		
 		<T>3</T>		
-		<OP>3191.25</OP>	
+		<OP>3592</OP>	
 	</Team>
 	<Team>
 		<Name>Anaheim</Name>
@@ -162,7 +162,7 @@
 		<W>12</W>		
 		<L>15</L>		
 		<T>3</T>		
-		<OP>3044.25</OP>	
+		<OP>3393</OP>	
 	</Team>
 	<Team>
 		<Name>Dallas</Name>
@@ -171,7 +171,7 @@
 		<W>10</W>		
 		<L>18</L>		
 		<T>2</T>		
-		<OP>2606.75</OP>	
+		<OP>2840</OP>	
 	</Team>
         <Team>
 		<Name>Los Angeles</Name>
@@ -180,7 +180,7 @@
 		<W>17</W>		
 		<L>11</L>		
 		<T>2</T>		
-		<OP>3298.75</OP>	
+		<OP>3609.75</OP>	
 	</Team>
 	<Team>
 		<Name>Utah</Name>
@@ -189,7 +189,7 @@
 		<W>17</W>		
 		<L>11</L>		
 		<T>2</T>		
-		<OP>3692</OP>	
+		<OP>4086.75</OP>	
 	</Team>
 	<Team>
 		<Name>Calgary</Name>
@@ -198,7 +198,7 @@
 		<W>26</W>		
 		<L>1</L>		
 		<T>3</T>		
-		<OP>4474.5</OP>	
+		<OP>4951.25</OP>	
 	</Team>
 	<Team>
 		<Name>Edmonton</Name>
@@ -207,7 +207,7 @@
 		<W>21</W>		
 		<L>6</L>		
 		<T>3</T>		
-		<OP>4236.25</OP>	
+		<OP>4829.25</OP>	
 	</Team>
 	<Team>
 	    <Name>Colorado</Name>
@@ -216,7 +216,7 @@
 		<W>8</W>		
 		<L>19</L>		
 		<T>3</T>		
-		<OP>2844.5</OP>	
+		<OP>3230.5</OP>	
 	</Team>
 	<Team>
 		<Name>Vancouver</Name>
@@ -225,7 +225,7 @@
 		<W>8</W>		
 		<L>19</L>		
 		<T>3</T>		
-		<OP>2885.25</OP>	
+		<OP>3227.25</OP>	
 	</Team>
 	<Team>
 		<Name>Minnesota</Name>
@@ -234,7 +234,7 @@
 		<W>5</W>		
 		<L>21</L>		
 		<T>4</T>		
-		<OP>2400.75</OP>	
+		<OP>2694</OP>	
 	</Team>
 	<Team>
 		<Name>Nashville</Name>
@@ -243,7 +243,7 @@
 		<W>21</W>		
 		<L>5</L>		
 		<T>4</T>		
-		<OP>4217</OP>	
+		<OP>4617.5</OP>	
 	</Team>
 	<Team>
 		<Name>Vegas</Name>
@@ -252,7 +252,7 @@
 		<W>6</W>		
 		<L>23</L>		
 		<T>1</T>		
-		<OP>2619</OP>	
+		<OP>2945.25</OP>	
 	</Team>
         <Team>
 		<Name>Seattle</Name>
@@ -261,7 +261,7 @@
 		<W>13</W>		
 		<L>15</L>		
 		<T>2</T>		
-		<OP>2279.25</OP>	
+		<OP>2661</OP>	
 	</Team>
 	<Team>
 		<Name>St. Louis</Name>
@@ -270,7 +270,7 @@
 		<W>10</W>		
 		<L>16</L>		
 		<T>4</T>		
-		<OP>2500</OP>	
+		<OP>2778.5</OP>	
 	</Team>
 	<Team>
 		<Name>Chicago</Name>
@@ -279,7 +279,7 @@
 		<W>9</W>		
 		<L>20</L>		
 		<T>1</T>		
-		<OP>2140.5</OP>	
+		<OP>2517.75</OP>	
 	</Team>
 	<Team>
 		<Name>Winnipeg</Name>
@@ -288,7 +288,7 @@
 		<W>12</W>		
 		<L>13</L>		
 		<T>5</T>		
-		<OP>2853.5</OP>	
+		<OP>3206.5</OP>	
 	</Team>	
 </standing>
 
