@@ -46,8 +46,8 @@
 			<UNPROTECTED></UNPROTECTED>
 			<WEB>https://www.hockeydb.com/ihdb/stats/pdisplay.php?pid=264523</WEB>
 			<TEAM>LA</TEAM>
-			<POS>FWD</POS>
-			<SLOT>6</SLOT>
+			<POS>GLT</POS>
+			<SLOT>21</SLOT>
 		</Player>
 		<Player>
 			<NAME>PRESTON, MATHIS</NAME>
@@ -218,7 +218,7 @@
 			<WEB>https://www.hockeydb.com/ihdb/stats/pdisplay.php?pid=247723</WEB>
 			<TEAM>LA</TEAM>
 			<POS>FWD</POS>
-			<SLOT>21</SLOT>
+			<SLOT>6</SLOT>
 		</Player>
 		<Player>
 			<NAME>TUNG, CALLUM</NAME>
