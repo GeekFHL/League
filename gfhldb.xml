@@ -2,7 +2,7 @@
 
 <GFHL>
 	<UPDATED>December 14, 2026</UPDATED>
-	<LASTTRANS>Vegas signs Ben Danford (D), releases Juuso Valimaki (D)</LASTTRANS>
+	<LASTTRANS>Minnesota claims Adam Engstrom (D) off waivers from Anaheim, releases Jonathan Aspirot (D)</LASTTRANS>
 	<DB>
 		<Player>
 			<NAME>FINLEY, QUINN</NAME>
@@ -279,9 +279,9 @@
 			<CAPTAIN></CAPTAIN>
 			<UNPROTECTED></UNPROTECTED>
 			<WEB>https://www.hockeydb.com/ihdb/stats/pdisplay.php?pid=195904</WEB>
-			<TEAM>MIN</TEAM>
+			<TEAM>fa</TEAM>
 			<POS>DEF</POS>
-			<SLOT>17</SLOT>
+			<SLOT></SLOT>
 		</Player>
 		<Player>
 			<NAME>SUNIEV, AYDAR</NAME>
@@ -1035,9 +1035,9 @@
 			<CAPTAIN></CAPTAIN>
 			<UNPROTECTED></UNPROTECTED>
 			<WEB>https://www.hockeydb.com/ihdb/stats/pdisplay.php?pid=244126</WEB>
-			<TEAM>fa</TEAM>
+			<TEAM>MIN</TEAM>
 			<POS>DEF</POS>
-			<SLOT></SLOT>
+			<SLOT>17</SLOT>
 		</Player>
 		<Player>
 			<NAME>PLANTE, MAX</NAME>
