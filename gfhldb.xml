@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="ISO-8859-1"?>
 
 <GFHL>
-	<UPDATED>December 7, 2026</UPDATED>
-	<LASTTRANS>Vegas signs Reid Schaefer (F), releases Nolan Allan (D)</LASTTRANS>
+	<UPDATED>December 14, 2026</UPDATED>
+	<LASTTRANS>Vegas signs Ben Danford (D), releases Juuso Valimaki (D)</LASTTRANS>
 	<DB>
 		<Player>
 			<NAME>FINLEY, QUINN</NAME>
@@ -12,6 +12,15 @@
 			<TEAM>BOS</TEAM>
 			<POS>FWD</POS>
 			<SLOT>9</SLOT>
+		</Player>
+		<Player>
+			<NAME>DANFORD, BEN</NAME>
+			<CAPTAIN></CAPTAIN>
+			<UNPROTECTED></UNPROTECTED>
+			<WEB>https://www.hockeydb.com/ihdb/stats/pdisplay.php?pid=262218</WEB>
+			<TEAM>VGK</TEAM>
+			<POS>DEF</POS>
+			<SLOT>15</SLOT>
 		</Player>
 		<Player>
 			<NAME>HAMILTON, BECKETT</NAME>
@@ -8712,9 +8721,9 @@
 			<CAPTAIN></CAPTAIN>
 			<UNPROTECTED></UNPROTECTED>
 			<WEB>https://www.hockeydb.com/ihdb/stats/pdisplay.php?pid=187366</WEB>
-			<TEAM>VGK</TEAM>
+			<TEAM>fa</TEAM>
 			<POS>DEF</POS>
-			<SLOT>15</SLOT>
+			<SLOT></SLOT>
 		</Player>
 		<Player>
 			<NAME>ANDERSEN, FREDERIK</NAME>
