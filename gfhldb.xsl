@@ -113,16 +113,6 @@ a.colorforward	 {color:#FFFFFF;}
 </table>
 <p />
 
-<table class="nobroder">
-<form name="player" method="post" action="http://www.hockeydb.com/ihdb/stats/findplayer.php">
-<tr>
-    <td class="no" align="center"><a href="http://hockeydb.com" target="_blank"><img src="http://www.hockeydb.com/images/logo.gif" alt="hockey DB" width="65%" border="0"></img></a></td>
-    <td class="no" width="25%" align="center"> <input type="text" name="full_name" class="inp2" /> </td>
-    <td class="no" width="25%" align="center"> <input name="imageField" type="image" src="http://www.hockeydb.com/images/btn_player-search.gif" width="147" height="30" border="0" /> </td>
-</tr>
-</form>
-</table>
-<p />
 <table class="noborder">
 	<tr>
 		<td><center><b>Team</b></center></td>
