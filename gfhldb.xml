@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="ISO-8859-1"?>
 
 <GFHL>
-	<UPDATED>December 14, 2026</UPDATED>
-	<LASTTRANS>Los Angeles signs Maxwell Crozier (D) and releases Zac Jones (D)</LASTTRANS>
+	<UPDATED>December 21, 2026</UPDATED>
+	<LASTTRANS>SJ claims Wilsby (D) off waivers, releases Mancini (D)</LASTTRANS>
 	<DB>
 		<Player>
 			<NAME>CALVERT, ATLEY</NAME>
@@ -2025,9 +2025,9 @@
 			<CAPTAIN></CAPTAIN>
 			<UNPROTECTED></UNPROTECTED>
 			<WEB>https://www.hockeydb.com/ihdb/stats/pdisplay.php?pid=219756</WEB>
-			<TEAM>SJ</TEAM>
+			<TEAM>fa</TEAM>
 			<POS>DEF</POS>
-			<SLOT>13</SLOT>
+			<SLOT></SLOT>
 		</Player>
 		<Player>
 			<NAME>PYYHTIA, MIKAEL</NAME>
@@ -12834,9 +12834,9 @@
 			<CAPTAIN></CAPTAIN>
 			<UNPROTECTED></UNPROTECTED>
 			<WEB>https://www.hockeydb.com/ihdb/stats/pdisplay.php?pid=223783</WEB>
-			<TEAM>fa</TEAM>
+			<TEAM>SJ</TEAM>
 			<POS>DEF</POS>
-			<SLOT></SLOT>
+			<SLOT>13</SLOT>
 		</Player>
 		<Player>
 			<NAME>FRANK, ETHEN</NAME>
