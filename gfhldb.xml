@@ -2,7 +2,7 @@
 
 <GFHL>
 	<UPDATED>December 21, 2026</UPDATED>
-	<LASTTRANS>SJ claims Wilsby (D) off waivers, releases Mancini (D)</LASTTRANS>
+	<LASTTRANS>LA signs Boumedienne (D), releases Halttunen (F)</LASTTRANS>
 	<DB>
 		<Player>
 			<NAME>CALVERT, ATLEY</NAME>
@@ -12,6 +12,15 @@
 			<TEAM>NJ</TEAM>
 			<POS>FWD</POS>
 			<SLOT>6</SLOT>
+		</Player>
+		<Player>
+			<NAME>BOUMEDIENNE, SASCHA</NAME>
+			<CAPTAIN></CAPTAIN>
+			<UNPROTECTED></UNPROTECTED>
+			<WEB>https://www.hockeydb.com/ihdb/stats/pdisplay.php?pid=269660</WEB>
+			<TEAM>LA</TEAM>
+			<POS>DEF</POS>
+			<SLOT>24</SLOT>
 		</Player>
 		<Player>
 			<NAME>DIMARSICO, MATTHEW</NAME>
@@ -153,9 +162,9 @@
 			<CAPTAIN></CAPTAIN>
 			<UNPROTECTED></UNPROTECTED>
 			<WEB>https://www.hockeydb.com/ihdb/stats/pdisplay.php?pid=262072</WEB>
-			<TEAM>LA</TEAM>
+			<TEAM>fa</TEAM>
 			<POS>FWD</POS>
-			<SLOT>9</SLOT>
+			<SLOT></SLOT>
 		</Player>
 		<Player>
 			<NAME>WARREN, NOAH</NAME>
@@ -839,7 +848,7 @@
 			<WEB>https://www.hockeydb.com/ihdb/stats/pdisplay.php?pid=288199</WEB>
 			<TEAM>LA</TEAM>
 			<POS>FWD</POS>
-			<SLOT>24</SLOT>
+			<SLOT>9</SLOT>
 		</Player>
 		<Player>
 			<NAME>STRAMEL, CHARLIE</NAME>
