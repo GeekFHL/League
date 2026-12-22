@@ -2,7 +2,7 @@
 
 <GFHL>
 	<UPDATED>December 21, 2026</UPDATED>
-	<LASTTRANS>LA signs Boumedienne (D), releases Halttunen (F)</LASTTRANS>
+	<LASTTRANS>Toronto signs Jeff Malott (F)</LASTTRANS>
 	<DB>
 		<Player>
 			<NAME>CALVERT, ATLEY</NAME>
@@ -12,6 +12,15 @@
 			<TEAM>NJ</TEAM>
 			<POS>FWD</POS>
 			<SLOT>6</SLOT>
+		</Player>
+		<Player>
+			<NAME>MALOTT, JEFF</NAME>
+			<CAPTAIN></CAPTAIN>
+			<UNPROTECTED></UNPROTECTED>
+			<WEB>https://www.hockeydb.com/ihdb/stats/pdisplay.php?pid=228894</WEB>
+			<TEAM>TOR</TEAM>
+			<POS>FWD</POS>
+			<SLOT>17</SLOT>
 		</Player>
 		<Player>
 			<NAME>BOUMEDIENNE, SASCHA</NAME>
@@ -99,9 +108,9 @@
 			<CAPTAIN></CAPTAIN>
 			<UNPROTECTED></UNPROTECTED>
 			<WEB>https://www.hockeydb.com/ihdb/stats/pdisplay.php?pid=263175</WEB>
-			<TEAM>VAN</TEAM>
+			<TEAM>fa</TEAM>
 			<POS>FWD</POS>
-			<SLOT>23</SLOT>
+			<SLOT></SLOT>
 		</Player>
 		<Player>
 			<NAME>CASTAGNA, JONATHAN</NAME>
@@ -3323,7 +3332,7 @@
 			<WEB>https://www.hockeydb.com/ihdb/stats/pdisplay.php?pid=240683</WEB>
 			<TEAM>VAN</TEAM>
 			<POS>FWD</POS>
-			<SLOT>8</SLOT>
+			<SLOT>23</SLOT>
 		</Player>
 		<Player>
 			<NAME>YAGER, BRAYDEN</NAME>
@@ -12618,9 +12627,9 @@
 			<CAPTAIN></CAPTAIN>
 			<UNPROTECTED>Y</UNPROTECTED>
 			<WEB>https://www.hockeydb.com/ihdb/stats/pdisplay.php?pid=155332</WEB>
-			<TEAM>TOR</TEAM>
+			<TEAM>VAN</TEAM>
 			<POS>FWD</POS>
-			<SLOT>17</SLOT>
+			<SLOT>8</SLOT>
 		</Player>
 		<Player>
 			<NAME>FOLIGNO, MARCUS</NAME>
