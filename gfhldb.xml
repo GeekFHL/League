@@ -1,9 +1,18 @@
 <?xml version="1.0" encoding="ISO-8859-1"?>
 
 <GFHL>
-	<UPDATED>December 21, 2026</UPDATED>
-	<LASTTRANS>Toronto signs Jeff Malott (F)</LASTTRANS>
+	<UPDATED>December 24, 2026</UPDATED>
+	<LASTTRANS>Boston claims Kasper Halttunen (F) from Los Angeles (1 claim) and releases Arthur Kaliyev (F)</LASTTRANS>
 	<DB>
+		<Player>
+			<NAME>RYABKIN, IVAN</NAME>
+			<CAPTAIN></CAPTAIN>
+			<UNPROTECTED></UNPROTECTED>
+			<WEB>https://www.hockeydb.com/ihdb/stats/pdisplay.php?pid=281644</WEB>
+			<TEAM>ANA</TEAM>
+			<POS>FWD</POS>
+			<SLOT>6</SLOT>
+		</Player>
 		<Player>
 			<NAME>CALVERT, ATLEY</NAME>
 			<CAPTAIN></CAPTAIN>
@@ -171,9 +180,9 @@
 			<CAPTAIN></CAPTAIN>
 			<UNPROTECTED></UNPROTECTED>
 			<WEB>https://www.hockeydb.com/ihdb/stats/pdisplay.php?pid=262072</WEB>
-			<TEAM>fa</TEAM>
+			<TEAM>BOS</TEAM>
 			<POS>FWD</POS>
-			<SLOT></SLOT>
+			<SLOT>3</SLOT>
 		</Player>
 		<Player>
 			<NAME>WARREN, NOAH</NAME>
@@ -7389,9 +7398,9 @@
 			<CAPTAIN></CAPTAIN>
 			<UNPROTECTED></UNPROTECTED>
 			<WEB>https://www.hockeydb.com/ihdb/stats/pdisplay.php?pid=151714</WEB>
-			<TEAM>ANA</TEAM>
+			<TEAM>fa</TEAM>
 			<POS>FWD</POS>
-			<SLOT>6</SLOT>
+			<SLOT></SLOT>
 		</Player>
 		<Player>
 			<NAME>RICHARD, ANTHONY</NAME>
@@ -8208,9 +8217,9 @@
 			<CAPTAIN></CAPTAIN>
 			<UNPROTECTED></UNPROTECTED>
 			<WEB>https://www.hockeydb.com/ihdb/stats/pdisplay.php?pid=208689</WEB>
-			<TEAM>BOS</TEAM>
+			<TEAM>fa</TEAM>
 			<POS>FWD</POS>
-			<SLOT>3</SLOT>
+			<SLOT></SLOT>
 		</Player>
 		<Player>
 			<NAME>NEWHOOK, ALEX</NAME>
@@ -9146,7 +9155,7 @@
 			<WEB>https://www.hockeydb.com/ihdb/stats/pdisplay.php?pid=120939</WEB>
 			<TEAM>NSH</TEAM>
 			<POS>FWD</POS>
-			<SLOT>23</SLOT>
+			<SLOT>3</SLOT>
 		</Player>
 		<Player>
 			<NAME>DERMOTT, TRAVIS</NAME>
@@ -10757,7 +10766,7 @@
 			<WEB>https://www.hockeydb.com/ihdb/stats/pdisplay.php?pid=145443</WEB>
 			<TEAM>NSH</TEAM>
 			<POS>FWD</POS>
-			<SLOT>2</SLOT>
+			<SLOT>23</SLOT>
 		</Player>
 		<Player>
 			<NAME>SKINNER, JEFF</NAME>
