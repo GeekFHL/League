@@ -5,8 +5,8 @@
 		<Name>Carolina</Name>
 		<Conf>East</Conf>
                 <Div>Metropolitan</Div> 
-		<W>29</W>		
-		<L>5</L>		
+		<W>30</W>		
+		<L>7</L>		
 		<T>2</T>		
 		<OP>5617</OP>	
 	</Team>	
@@ -14,8 +14,8 @@
 		<Name>NY Rangers</Name>		
 		<Conf>East</Conf>
                 <Div>Metropolitan</Div> 
-		<W>21</W>		
-		<L>12</L>		
+		<W>22</W>		
+		<L>14</L>		
 		<T>3</T>		
 		<OP>4769.75</OP>	
 	</Team>	
@@ -23,17 +23,17 @@
 		<Name>New Jersey</Name>		
 		<Conf>East</Conf>
                 <Div>Metropolitan</Div> 
-		<W>19</W>		
+		<W>21</W>		
 		<L>12</L>		
-		<T>5</T>		
+		<T>6</T>		
 		<OP>4536.75</OP>	
 	</Team>	
 	<Team>		
 		<Name>Philadelphia</Name>		
 		<Conf>East</Conf>
                 <Div>Metropolitan</Div> 
-		<W>8</W>		
-		<L>26</L>		
+		<W>9</W>		
+		<L>28</L>		
 		<T>2</T>		
 		<OP>3351</OP>	
 	</Team>	
@@ -41,8 +41,8 @@
 		<Name>NY Islanders</Name>		
 		<Conf>East</Conf>
                 <Div>Metropolitan</Div> 
-		<W>23</W>		
-		<L>9</L>		
+		<W>24</W>		
+		<L>11</L>		
 		<T>4</T>		
 		<OP>5021.75</OP>	
 	</Team>
@@ -50,8 +50,8 @@
 		<Name>Ottawa</Name>		
 		<Conf>East</Conf>
                 <Div>Atlantic</Div>
-		<W>5</W>		
-		<L>29</L>		
+		<W>7</W>		
+		<L>30</L>		
 		<T>2</T>		
 		<OP>2360.5</OP>	
 	</Team>	
@@ -59,7 +59,7 @@
 		<Name>Toronto</Name>		
 		<Conf>East</Conf>
                 <Div>Atlantic</Div>
-		<W>28</W>		
+		<W>31</W>		
 		<L>5</L>		
 		<T>3</T>		
 		<OP>6497.5</OP>	
@@ -69,17 +69,17 @@
 		<Name>Buffalo</Name>		
 		<Conf>East</Conf>
                 <Div>Atlantic</Div>
-		<W>15</W>		
-		<L>20</L>		
-		<T>1</T>		
+		<W>16</W>		
+		<L>21</L>		
+		<T>2</T>		
 		<OP>4607.25</OP>	
 	</Team>	
 	<Team>	
 		<Name>Montreal</Name>		
 		<Conf>East</Conf>
                 <Div>Atlantic</Div> 
-		<W>21</W>		
-		<L>11</L>		
+		<W>23</W>		
+		<L>12</L>		
 		<T>4</T>		
 		<OP>5072</OP>	
 	</Team>		
@@ -87,8 +87,8 @@
 		<Name>Boston</Name>		
 		<Conf>East</Conf>
                 <Div>Atlantic</Div> 
-		<W>10</W>		
-		<L>23</L>		
+		<W>12</W>		
+		<L>24</L>		
 		<T>3</T>		
 		<OP>3606.5</OP>	
 	</Team>	
@@ -96,8 +96,8 @@
 		<Name>Detroit</Name>		
 		<Conf>East</Conf>
                 <Div>Atlantic</Div> 
-		<W>4</W>		
-		<L>32</L>		
+		<W>5</W>		
+		<L>34</L>		
 		<T>0</T>		
 		<OP>2685.25</OP>	
 	</Team>	
@@ -105,17 +105,17 @@
 		<Name>Florida</Name>		
 		<Conf>East</Conf>
                 <Div>Atlantic</Div> 
-		<W>24</W>		
-		<L>10</L>		
-		<T>2</T>		
+		<W>25</W>		
+		<L>11</L>		
+		<T>3</T>		
 		<OP>5215.25</OP>	
 	</Team>	
 	<Team>		
 		<Name>Tampa Bay</Name>		
 		<Conf>East</Conf>
                 <Div>Atlantic</Div> 
-		<W>24</W>		
-		<L>10</L>		
+		<W>26</W>		
+		<L>11</L>		
 		<T>2</T>		
 		<OP>5564.25</OP>	
 	</Team>
@@ -124,7 +124,7 @@
 		<Conf>East</Conf>
                 <Div>Metropolitan</Div> 
 		<W>13</W>		
-		<L>21</L>		
+		<L>24</L>		
 		<T>2</T>		
 		<OP>3509.75</OP>	
     </Team>
@@ -132,8 +132,8 @@
 		<Name>Columbus</Name>		
 		<Conf>East</Conf>
                 <Div>Metropolitan</Div> 
-		<W>18</W>		
-		<L>13</L>		
+		<W>20</W>		
+		<L>14</L>		
 		<T>5</T>		
 		<OP>4836</OP>	
     </Team>
@@ -141,8 +141,8 @@
 		<Name>Washington</Name>		
 		<Conf>East</Conf>
                 <Div>Metropolitan</Div> 
-		<W>16</W>		
-		<L>19</L>		
+		<W>17</W>		
+		<L>21</L>		
 		<T>1</T>		
 		<OP>3956.5</OP>	
 	</Team>	
@@ -150,8 +150,8 @@
 		<Name>San Jose</Name>
 		<Conf>West</Conf>
                 <Div>Pacific</Div> 
-		<W>14</W>		
-		<L>19</L>		
+		<W>15</W>		
+		<L>21</L>		
 		<T>3</T>		
 		<OP>4214</OP>	
 	</Team>
@@ -159,8 +159,8 @@
 		<Name>Anaheim</Name>
 		<Conf>West</Conf>
                 <Div>Pacific</Div> 
-		<W>12</W>		
-		<L>21</L>		
+		<W>13</W>		
+		<L>23</L>		
 		<T>3</T>		
 		<OP>3800</OP>	
 	</Team>
@@ -169,7 +169,7 @@
 		<Conf>West</Conf>
                 <Div>Central</Div> 
 		<W>11</W>		
-		<L>22</L>		
+		<L>25</L>		
 		<T>3</T>		
 		<OP>3499.75</OP>	
 	</Team>
@@ -177,8 +177,8 @@
 		<Name>Los Angeles</Name>
 		<Conf>West</Conf>
                 <Div>Pacific</Div> 
-		<W>21</W>		
-		<L>13</L>		
+		<W>23</W>		
+		<L>14</L>		
 		<T>2</T>		
 		<OP>4306.25</OP>	
 	</Team>
@@ -186,16 +186,16 @@
 		<Name>Utah</Name>
 		<Conf>West</Conf>
                 <Div>Central</Div> 
-		<W>21</W>		
-		<L>13</L>		
-		<T>2</T>		
+		<W>22</W>		
+		<L>14</L>		
+		<T>3</T>		
 		<OP>4897</OP>	
 	</Team>
 	<Team>
 		<Name>Calgary</Name>
 		<Conf>West</Conf>
                 <Div>Pacific</Div> 
-		<W>32</W>		
+		<W>35</W>		
 		<L>1</L>		
 		<T>3</T>		
 		<OP>6001.25</OP>	
@@ -204,8 +204,8 @@
 		<Name>Edmonton</Name>
 		<Conf>West</Conf>
                 <Div>Pacific</Div> 
-		<W>26</W>		
-		<L>7</L>		
+		<W>28</W>		
+		<L>8</L>		
 		<T>3</T>		
 		<OP>5755.25</OP>	
 	</Team>
@@ -213,8 +213,8 @@
 	    <Name>Colorado</Name>
 		<Conf>West</Conf>
                 <Div>Central</Div> 
-		<W>11</W>		
-		<L>21</L>		
+		<W>12</W>		
+		<L>23</L>		
 		<T>4</T>		
 		<OP>3936.75</OP>	
 	</Team>
@@ -222,8 +222,8 @@
 		<Name>Vancouver</Name>
 		<Conf>West</Conf>
                 <Div>Pacific</Div> 
-		<W>10</W>		
-		<L>23</L>		
+		<W>12</W>		
+		<L>24</L>		
 		<T>3</T>		
 		<OP>3949.5</OP>	
 	</Team>
@@ -231,8 +231,8 @@
 		<Name>Minnesota</Name>
 		<Conf>West</Conf>
                 <Div>Central</Div> 
-		<W>6</W>		
-		<L>25</L>		
+		<W>8</W>		
+		<L>26</L>		
 		<T>5</T>		
 		<OP>3252.5</OP>	
 	</Team>
@@ -240,8 +240,8 @@
 		<Name>Nashville</Name>
 		<Conf>West</Conf>
                 <Div>Central</Div> 
-		<W>27</W>		
-		<L>5</L>		
+		<W>29</W>		
+		<L>6</L>		
 		<T>4</T>		
 		<OP>5486.5</OP>	
 	</Team>
@@ -249,8 +249,8 @@
 		<Name>Vegas</Name>
 		<Conf>West</Conf>
                 <Div>Pacific</Div> 
-		<W>6</W>		
-		<L>28</L>		
+		<W>7</W>		
+		<L>30</L>		
 		<T>2</T>		
 		<OP>3474.5</OP>	
 	</Team>
@@ -259,25 +259,25 @@
 		<Conf>West</Conf>
                 <Div>Pacific</Div> 
 		<W>15</W>		
-		<L>19</L>		
-		<T>2</T>		
+		<L>21</L>		
+		<T>3</T>		
 		<OP>3336.5</OP>	
 	</Team>
 	<Team>
 		<Name>St. Louis</Name>
 		<Conf>West</Conf>
                 <Div>Central</Div> 
-		<W>14</W>		
-		<L>17</L>		
-		<T>5</T>		
+		<W>15</W>		
+		<L>18</L>		
+		<T>6</T>		
 		<OP>3581</OP>	
 	</Team>
 	<Team>
 		<Name>Chicago</Name>
 		<Conf>West</Conf>
                 <Div>Central</Div> 
-		<W>10</W>		
-		<L>25</L>		
+		<W>11</W>		
+		<L>27</L>		
 		<T>1</T>		
 		<OP>2996.25</OP>	
 	</Team>
@@ -285,8 +285,8 @@
 		<Name>Winnipeg</Name>
 		<Conf>West</Conf>
                 <Div>Central</Div> 
-		<W>16</W>		
-		<L>14</L>		
+		<W>18</W>		
+		<L>15</L>		
 		<T>6</T>		
 		<OP>4013.5</OP>	
 	</Team>	
