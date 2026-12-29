@@ -2,7 +2,7 @@
 
 <GFHL>
 	<UPDATED>December 28, 2026</UPDATED>
-	<LASTTRANS>Edmonton signs Haula (F), releases Cotter (F) </LASTTRANS>
+	<LASTTRANS>Vegas signs Genborg (F), releases DiMarsico (F) </LASTTRANS>
 	<DB>
 		<Player>
 			<NAME>RYABKIN, IVAN</NAME>
@@ -12,6 +12,15 @@
 			<TEAM>ANA</TEAM>
 			<POS>FWD</POS>
 			<SLOT>6</SLOT>
+		</Player>
+		<Player>
+			<NAME>GENBORG, EDDIE</NAME>
+			<CAPTAIN></CAPTAIN>
+			<UNPROTECTED></UNPROTECTED>
+			<WEB>https://www.hockeydb.com/ihdb/stats/pdisplay.php?pid=269145</WEB>
+			<TEAM>VGK</TEAM>
+			<POS>FWD</POS>
+			<SLOT>9</SLOT>
 		</Player>
 		<Player>
 			<NAME>CALVERT, ATLEY</NAME>
@@ -45,9 +54,9 @@
 			<CAPTAIN></CAPTAIN>
 			<UNPROTECTED></UNPROTECTED>
 			<WEB>https://www.hockeydb.com/ihdb/stats/pdisplay.php?pid=261376</WEB>
-			<TEAM>VGK</TEAM>
+			<TEAM>fa</TEAM>
 			<POS>FWD</POS>
-			<SLOT>9</SLOT>
+			<SLOT></SLOT>
 		</Player>
 		<Player>
 			<NAME>FINLEY, QUINN</NAME>
