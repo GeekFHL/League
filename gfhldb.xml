@@ -2,7 +2,7 @@
 
 <GFHL>
 	<UPDATED>December 28, 2026</UPDATED>
-	<LASTTRANS>Vegas signs Genborg (F), releases DiMarsico (F) </LASTTRANS>
+	<LASTTRANS>Montreal signs Soderblom (F), releases Mangiapane (F) </LASTTRANS>
 	<DB>
 		<Player>
 			<NAME>RYABKIN, IVAN</NAME>
@@ -4077,9 +4077,9 @@
 			<CAPTAIN></CAPTAIN>
 			<UNPROTECTED></UNPROTECTED>
 			<WEB>https://www.hockeydb.com/ihdb/stats/pdisplay.php?pid=225171</WEB>
-			<TEAM>fa</TEAM>
+			<TEAM>MTL</TEAM>
 			<POS>FWD</POS>
-			<SLOT></SLOT>
+			<SLOT>9</SLOT>
 		</Player>
 		<Player>
 			<NAME>MAENALANEN, SAKU</NAME>
@@ -7749,9 +7749,9 @@
 			<CAPTAIN></CAPTAIN>
 			<UNPROTECTED></UNPROTECTED>
 			<WEB>https://www.hockeydb.com/ihdb/stats/pdisplay.php?pid=170147</WEB>
-			<TEAM>MTL</TEAM>
+			<TEAM>fa</TEAM>
 			<POS>FWD</POS>
-			<SLOT>9</SLOT>
+			<SLOT></SLOT>
 		</Player>
 		<Player>
 			<NAME>WEAL, JORDAN</NAME>
