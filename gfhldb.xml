@@ -6505,7 +6505,7 @@
 		<Player>
 			<NAME>LANKINEN, KEVIN</NAME>
 			<CAPTAIN></CAPTAIN>
-			<UNPROTECTED></UNPROTECTED>
+			<UNPROTECTED>Y</UNPROTECTED>
 			<WEB>https://www.hockeydb.com/ihdb/stats/pdisplay.php?pid=169515</WEB>
 			<TEAM>VGK</TEAM>
 			<POS>GLT</POS>
@@ -7846,7 +7846,7 @@
 		<Player>
 			<NAME>ROMANOV, ALEXANDER</NAME>
 			<CAPTAIN></CAPTAIN>
-			<UNPROTECTED></UNPROTECTED>
+			<UNPROTECTED>Y</UNPROTECTED>
 			<WEB>https://www.hockeydb.com/ihdb/stats/pdisplay.php?pid=213745</WEB>
 			<TEAM>VGK</TEAM>
 			<POS>DEF</POS>
@@ -8323,7 +8323,7 @@
 		<Player>
 			<NAME>TURCOTTE, ALEX</NAME>
 			<CAPTAIN></CAPTAIN>
-			<UNPROTECTED></UNPROTECTED>
+			<UNPROTECTED>Y</UNPROTECTED>
 			<WEB>https://www.hockeydb.com/ihdb/stats/pdisplay.php?pid=209490</WEB>
 			<TEAM>VGK</TEAM>
 			<POS>FWD</POS>
@@ -8332,7 +8332,7 @@
 		<Player>
 			<NAME>BYRAM, BOWEN</NAME>
 			<CAPTAIN></CAPTAIN>
-			<UNPROTECTED></UNPROTECTED>
+			<UNPROTECTED>Y</UNPROTECTED>
 			<WEB>https://www.hockeydb.com/ihdb/stats/pdisplay.php?pid=196997</WEB>
 			<TEAM>PIT</TEAM>
 			<POS>DEF</POS>
@@ -9889,7 +9889,7 @@
 		<Player>
 			<NAME>PESCE, BRETT</NAME>
 			<CAPTAIN></CAPTAIN>
-			<UNPROTECTED></UNPROTECTED>
+			<UNPROTECTED>Y</UNPROTECTED>
 			<WEB>https://www.hockeydb.com/ihdb/stats/pdisplay.php?pid=158164</WEB>
 			<TEAM>PIT</TEAM>
 			<POS>DEF</POS>
@@ -10960,7 +10960,7 @@
 		<Player>
 			<NAME>RODRIGUES, EVAN</NAME>
 			<CAPTAIN></CAPTAIN>
-			<UNPROTECTED></UNPROTECTED>
+			<UNPROTECTED>Y</UNPROTECTED>
 			<WEB>https://www.hockeydb.com/ihdb/stats/pdisplay.php?pid=125404</WEB>
 			<TEAM>VGK</TEAM>
 			<POS>FWD</POS>
@@ -11779,7 +11779,7 @@
 		<Player>
 			<NAME>TARASENKO, VLADIMIR</NAME>
 			<CAPTAIN></CAPTAIN>
-			<UNPROTECTED></UNPROTECTED>
+			<UNPROTECTED>Y</UNPROTECTED>
 			<WEB>https://www.hockeydb.com/ihdb/stats/pdisplay.php?pid=117204</WEB>
 			<TEAM>PIT</TEAM>
 			<POS>FWD</POS>
@@ -12031,7 +12031,7 @@
 		<Player>
 			<NAME>HALL, TAYLOR</NAME>
 			<CAPTAIN></CAPTAIN>
-			<UNPROTECTED></UNPROTECTED>
+			<UNPROTECTED>Y</UNPROTECTED>
 			<WEB>https://www.hockeydb.com/ihdb/stats/pdisplay.php?pid=106818</WEB>
 			<TEAM>VGK</TEAM>
 			<POS>FWD</POS>
