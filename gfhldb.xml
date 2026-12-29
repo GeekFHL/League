@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="ISO-8859-1"?>
 
 <GFHL>
-	<UPDATED>December 24, 2026</UPDATED>
-	<LASTTRANS>Boston claims Kasper Halttunen (F) from Los Angeles (1 claim) and releases Arthur Kaliyev (F)</LASTTRANS>
+	<UPDATED>December 28, 2026</UPDATED>
+	<LASTTRANS>Calgary signs Lapierre (F), releases Wallinder (D)</LASTTRANS>
 	<DB>
 		<Player>
 			<NAME>RYABKIN, IVAN</NAME>
@@ -3598,11 +3598,11 @@
 		<Player>
 			<NAME>WALLINDER, WILLIAM</NAME>
 			<CAPTAIN></CAPTAIN>
-			<UNPROTECTED>Y</UNPROTECTED>
+			<UNPROTECTED></UNPROTECTED>
 			<WEB>https://www.hockeydb.com/ihdb/stats/pdisplay.php?pid=229805</WEB>
-			<TEAM>CGY</TEAM>
+			<TEAM>fa</TEAM>
 			<POS>DEF</POS>
-			<SLOT>21</SLOT>
+			<SLOT></SLOT>
 		</Player>
 		<Player>
 			<NAME>HARPUR, BEN</NAME>
@@ -6561,9 +6561,9 @@
 			<CAPTAIN></CAPTAIN>
 			<UNPROTECTED></UNPROTECTED>
 			<WEB>https://www.hockeydb.com/ihdb/stats/pdisplay.php?pid=216556</WEB>
-			<TEAM>fa</TEAM>
+			<TEAM>CGY</TEAM>
 			<POS>FWD</POS>
-			<SLOT></SLOT>
+			<SLOT>1</SLOT>
 		</Player>
 		<Player>
 			<NAME>BRISSON, BRENDAN</NAME>
@@ -11216,7 +11216,7 @@
 			<WEB>https://www.hockeydb.com/ihdb/stats/pdisplay.php?pid=162163</WEB>
 			<TEAM>CGY</TEAM>
 			<POS>FWD</POS>
-			<SLOT>1</SLOT>
+			<SLOT>21</SLOT>
 		</Player>
 		<Player>
 			<NAME>NYQUIST, GUSTAV</NAME>
