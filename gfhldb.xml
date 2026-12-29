@@ -2,7 +2,7 @@
 
 <GFHL>
 	<UPDATED>December 28, 2026</UPDATED>
-	<LASTTRANS>Montreal signs Soderblom (F), releases Mangiapane (F) </LASTTRANS>
+	<LASTTRANS>Boston signs Matias Vanhanen (F), releases Connor Zary (F) </LASTTRANS>
 	<DB>
 		<Player>
 			<NAME>RYABKIN, IVAN</NAME>
@@ -12,6 +12,15 @@
 			<TEAM>ANA</TEAM>
 			<POS>FWD</POS>
 			<SLOT>6</SLOT>
+		</Player>
+		<Player>
+			<NAME>VANHANEN, MATIAS</NAME>
+			<CAPTAIN></CAPTAIN>
+			<UNPROTECTED></UNPROTECTED>
+			<WEB>https://www.hockeydb.com/ihdb/stats/pdisplay.php?pid=290296</WEB>
+			<TEAM>BOS</TEAM>
+			<POS>FWD</POS>
+			<SLOT>2</SLOT>
 		</Player>
 		<Player>
 			<NAME>GENBORG, EDDIE</NAME>
@@ -6624,9 +6633,9 @@
 			<CAPTAIN></CAPTAIN>
 			<UNPROTECTED></UNPROTECTED>
 			<WEB>https://www.hockeydb.com/ihdb/stats/pdisplay.php?pid=208600</WEB>
-			<TEAM>BOS</TEAM>
+			<TEAM>fa</TEAM>
 			<POS>FWD</POS>
-			<SLOT>2</SLOT>
+			<SLOT></SLOT>
 		</Player>
 		<Player>
 			<NAME>RATHBONE, JACK</NAME>
