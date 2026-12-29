@@ -2,7 +2,7 @@
 
 <GFHL>
 	<UPDATED>December 28, 2026</UPDATED>
-	<LASTTRANS>Calgary signs Lapierre (F), releases Wallinder (D)</LASTTRANS>
+	<LASTTRANS>Edmonton signs Haula (F), releases Cotter (F) </LASTTRANS>
 	<DB>
 		<Player>
 			<NAME>RYABKIN, IVAN</NAME>
@@ -3805,11 +3805,11 @@
 		<Player>
 			<NAME>COTTER, PAUL</NAME>
 			<CAPTAIN></CAPTAIN>
-			<UNPROTECTED>Y</UNPROTECTED>
+			<UNPROTECTED></UNPROTECTED>
 			<WEB>https://www.hockeydb.com/ihdb/stats/pdisplay.php?pid=195694</WEB>
-			<TEAM>EDM</TEAM>
+			<TEAM>fa</TEAM>
 			<POS>FWD</POS>
-			<SLOT>3</SLOT>
+			<SLOT></SLOT>
 		</Player>
 		<Player>
 			<NAME>MAKINIEMI, EETU</NAME>
@@ -9144,9 +9144,9 @@
 			<CAPTAIN></CAPTAIN>
 			<UNPROTECTED></UNPROTECTED>
 			<WEB>https://www.hockeydb.com/ihdb/stats/pdisplay.php?pid=120930</WEB>
-			<TEAM>fa</TEAM>
+			<TEAM>EDM</TEAM>
 			<POS>FWD</POS>
-			<SLOT></SLOT>
+			<SLOT>3</SLOT>
 		</Player>
 		<Player>
 			<NAME>KREIDER, CHRIS</NAME>
