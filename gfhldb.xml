@@ -1,9 +1,27 @@
 <?xml version="1.0" encoding="ISO-8859-1"?>
 
 <GFHL>
-	<UPDATED>December 28, 2026</UPDATED>
-	<LASTTRANS>Boston signs Matias Vanhanen (F), releases Connor Zary (F) </LASTTRANS>
+	<UPDATED>December 31, 2026</UPDATED>
+	<LASTTRANS>Toronto Buffalo trade (still have another trade to do)</LASTTRANS>
 	<DB>
+		<Player>
+			<NAME>MERCURI, LUCAS</NAME>
+			<CAPTAIN></CAPTAIN>
+			<UNPROTECTED></UNPROTECTED>
+			<WEB>https://www.hockeydb.com/ihdb/stats/pdisplay.php?pid=231729</WEB>
+			<TEAM>EDM</TEAM>
+			<POS>FWD</POS>
+			<SLOT>18</SLOT>
+		</Player>
+		<Player>
+			<NAME>HARENSTAM, LOVE</NAME>
+			<CAPTAIN></CAPTAIN>
+			<UNPROTECTED></UNPROTECTED>
+			<WEB>https://www.hockeydb.com/ihdb/stats/pdisplay.php?pid=264691</WEB>
+			<TEAM>SEA</TEAM>
+			<POS>GLT</POS>
+			<SLOT>21</SLOT>
+		</Player>
 		<Player>
 			<NAME>RYABKIN, IVAN</NAME>
 			<CAPTAIN></CAPTAIN>
@@ -45,9 +63,9 @@
 			<CAPTAIN></CAPTAIN>
 			<UNPROTECTED></UNPROTECTED>
 			<WEB>https://www.hockeydb.com/ihdb/stats/pdisplay.php?pid=176312</WEB>
-			<TEAM>TOR</TEAM>
+			<TEAM>fa</TEAM>
 			<POS>FWD</POS>
-			<SLOT>17</SLOT>
+			<SLOT></SLOT>
 		</Player>
 		<Player>
 			<NAME>BOUMEDIENNE, SASCHA</NAME>
@@ -468,9 +486,9 @@
 			<CAPTAIN></CAPTAIN>
 			<UNPROTECTED></UNPROTECTED>
 			<WEB>https://www.hockeydb.com/ihdb/stats/pdisplay.php?pid=286328</WEB>
-			<TEAM>EDM</TEAM>
+			<TEAM>fa</TEAM>
 			<POS>DEF</POS>
-			<SLOT>21</SLOT>
+			<SLOT></SLOT>
 		</Player>
 		<Player>
 			<NAME>HERMANSSON, ELTON</NAME>
@@ -1780,11 +1798,11 @@
 		<Player>
 			<NAME>BEAR, CARTER</NAME>
 			<CAPTAIN></CAPTAIN>
-			<UNPROTECTED>Y</UNPROTECTED>
+			<UNPROTECTED></UNPROTECTED>
 			<WEB>https://www.hockeydb.com/ihdb/stats/pdisplay.php?pid=264349</WEB>
-			<TEAM>TOR</TEAM>
+			<TEAM>BUF</TEAM>
 			<POS>FWD</POS>
-			<SLOT>24</SLOT>
+			<SLOT>5</SLOT>
 		</Player>
 		<Player>
 			<NAME>KINDEL, BENJAMIN</NAME>
@@ -2430,9 +2448,9 @@
 			<CAPTAIN></CAPTAIN>
 			<UNPROTECTED></UNPROTECTED>
 			<WEB>https://www.hockeydb.com/ihdb/stats/pdisplay.php?pid=262249</WEB>
-			<TEAM>SEA</TEAM>
+			<TEAM>fa</TEAM>
 			<POS>FWD</POS>
-			<SLOT>21</SLOT>
+			<SLOT></SLOT>
 		</Player>
 		<Player>
 			<NAME>LAMOUREUX, MAVERIC</NAME>
@@ -4869,9 +4887,9 @@
 			<CAPTAIN></CAPTAIN>
 			<UNPROTECTED></UNPROTECTED>
 			<WEB>https://www.hockeydb.com/ihdb/stats/pdisplay.php?pid=220134</WEB>
-			<TEAM>TOR</TEAM>
+			<TEAM>BUF</TEAM>
 			<POS>DEF</POS>
-			<SLOT>15</SLOT>
+			<SLOT>14</SLOT>
 		</Player>
 		<Player>
 			<NAME>HUNT, DRYDEN</NAME>
@@ -10800,9 +10818,9 @@
 			<CAPTAIN></CAPTAIN>
 			<UNPROTECTED></UNPROTECTED>
 			<WEB>https://www.hockeydb.com/ihdb/stats/pdisplay.php?pid=106132</WEB>
-			<TEAM>BUF</TEAM>
+			<TEAM>TOR</TEAM>
 			<POS>FWD</POS>
-			<SLOT>5</SLOT>
+			<SLOT>24</SLOT>
 		</Player>
 		<Player>
 			<NAME>KELLER, CLAYTON</NAME>
@@ -10854,9 +10872,9 @@
 			<CAPTAIN></CAPTAIN>
 			<UNPROTECTED></UNPROTECTED>
 			<WEB>https://www.hockeydb.com/ihdb/stats/pdisplay.php?pid=170118</WEB>
-			<TEAM>BUF</TEAM>
+			<TEAM>TOR</TEAM>
 			<POS>DEF</POS>
-			<SLOT>13</SLOT>
+			<SLOT>15</SLOT>
 		</Player>
 		<Player>
 			<NAME>MCDONAGH, RYAN</NAME>
@@ -12303,9 +12321,9 @@
 			<CAPTAIN></CAPTAIN>
 			<UNPROTECTED></UNPROTECTED>
 			<WEB>https://www.hockeydb.com/ihdb/stats/pdisplay.php?pid=99508</WEB>
-			<TEAM>BUF</TEAM>
+			<TEAM>TOR</TEAM>
 			<POS>DEF</POS>
-			<SLOT>14</SLOT>
+			<SLOT>12</SLOT>
 		</Player>
 		<Player>
 			<NAME>KANE, EVANDER</NAME>
@@ -12350,7 +12368,7 @@
 			<WEB>https://www.hockeydb.com/ihdb/stats/pdisplay.php?pid=160323</WEB>
 			<TEAM>EDM</TEAM>
 			<POS>DEF</POS>
-			<SLOT>18</SLOT>
+			<SLOT>21</SLOT>
 		</Player>
 		<Player>
 			<NAME>HEDMAN, VICTOR</NAME>
@@ -12593,7 +12611,7 @@
 			<WEB>https://www.hockeydb.com/ihdb/stats/pdisplay.php?pid=187455</WEB>
 			<TEAM>TOR</TEAM>
 			<POS>DEF</POS>
-			<SLOT>12</SLOT>
+			<SLOT>17</SLOT>
 		</Player>
 		<Player>
 			<NAME>ORLOV, DMITRI</NAME>
